@@ -1,0 +1,32 @@
+.container {
+width: 500px;
+margin: auto;
+padding: 20px;
+}
+
+
+.add-box, .filter-box {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+
+
+.task {
+background: #f2f2f2;
+padding: 15px;
+border-radius: 8px;
+margin-bottom: 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+.remove {
+background: red;
+color: #fff;
+border: none;
+padding: 5px 10px;
+border-radius: 5px;
+}

@@ -1,0 +1,44 @@
+
+<div class="container">
+<h2>Task Manager</h2>
+
+
+<!-- إضافة مهمة -->
+<div class="add-box">
+<input #titleInput type="text" placeholder="Title" />
+<input #descInput type="text" placeholder="Description" />
+<button (click)="addTask(titleInput, descInput)">Add Task</button>
+</div>
+
+
+<!-- الفلترة -->
+ <div class="filter-box">
+    <label for="statusFilter">Filter by Status:</label>
+    <select id="statusFilter" (change)="(($event.target))">
+      <option value="All">All</option>
+      <option value="Pending">Pending</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Completed">Completed</option>
+    </select>
+  </div>
+
+  <!-- إضافة مهمة -->
+  <div class="add-box">
+    <input #titleInput type="text" placeholder="Title" />
+    <input #descInput type="text" placeholder="Description" />
+    <button (click)="addTask(titleInput, descInput)">Add Task</button>
+  </div>
+
+  <!-- عرض المهام المفلترة -->
+  <div class="task" ngFor="let task of filteredTasks$ | async">
+    <!-- <h3>{{ task.title }}</h3> -->
+    <!-- <p>{{ task.description }}</p> -->
+    <!-- <select [value]="task.status" (change)="changeStatus(task.id, $any($event.target).value)">
+      <option value="Pending">Pending</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Completed">Completed</option>
+    </select> -->
+    <!-- <button class="remove" (click)="removeTask(task.id)">X</button> -->
+  </div>
+</div>
+
